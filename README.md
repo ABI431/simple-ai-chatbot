@@ -5,6 +5,9 @@ Flask, vanilla JavaScript, and a purple/blue "premium AI product" visual style.
 
 ![status](https://img.shields.io/badge/status-ready-8b5cf6)
 
+## 🚀 LIVE APPLICATION 
+https://simple-ai-chatbot-58cl.onrender.com/
+
 ## 1. Overview
 
 This is a single-page chat application:
